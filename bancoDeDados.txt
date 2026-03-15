@@ -1,0 +1,6 @@
+ |  |  | 
+Alexandre | categoria | 5 | 4
+pente | categoria | 10 | 
+sapato | categoria | 10 | 80
+arroz|Produtos novos|2|10.00
+feijão|Produtos novos|2|7.00
